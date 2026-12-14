@@ -9,9 +9,10 @@
 /* ── Container ──────────────────────────────────────────────────────────── */
 
 /* The sizing rules below are deliberate workarounds for how the frontend's
- * menu row lays out flex children. Full reasoning: CLAUDE.md, "Monitor Bar
- * Layout in the Menu Row". Don't simplify them without reading that first.
- * gap / padding / bar min-width are mirrored as constants in resourceMonitor.js. */
+ * menu row lays out flex children. Full reasoning: docs/design-notes.md,
+ * "Resource Monitor — Menu-Row Bar Layout". Don't simplify them without
+ * reading that first. gap / padding / bar min-width are mirrored as
+ * constants in resourceMonitor.js. */
 #enhutils-monitor-root {
     display: flex;
     flex-direction: row;

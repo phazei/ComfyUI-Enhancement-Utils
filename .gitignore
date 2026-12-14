@@ -7,3 +7,5 @@ src/node_modules/
 
 # Local image-loader folder allowlist (template: allowed_folders.rename.txt)
 allowed_folders.txt
+/noodle-testing/node_modules/
+/noodle-testing/tmp/
